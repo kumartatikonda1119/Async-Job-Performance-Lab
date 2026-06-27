@@ -1,0 +1,23 @@
+{
+  "name": "async-job-performance-lab",
+  "version": "1.0.0",
+  "description": "Benchmark cron polling against Redis-backed queue workers.",
+  "main": "src/api.js",
+  "scripts": {
+    "api": "node src/api.js",
+    "cron": "node src/cron-worker.js",
+    "worker": "node src/queue-worker.js",
+    "migrate": "node src/migrate.js",
+    "benchmark": "node src/benchmark.js",
+    "start": "node src/api.js"
+  },
+  "dependencies": {
+    "@bull-board/api": "^6.9.2",
+    "@bull-board/express": "^6.9.2",
+    "bullmq": "^5.56.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "ioredis": "^5.6.1",
+    "pg": "^8.13.1"
+  }
+}
